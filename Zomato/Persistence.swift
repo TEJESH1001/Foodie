@@ -2,7 +2,6 @@
 //  Persistence.swift
 //  Zomato
 //
-//  Created by Gaddam, Nagatejesh on 04/03/26.
 //
 
 import CoreData

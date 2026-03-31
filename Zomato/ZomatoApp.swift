@@ -1,20 +1,16 @@
 //
-//  ZomatoApp.swift
-//  Zomato
+//  FoodieApp.swift
+//  Foodie
 //
-//  Created by Gaddam, Nagatejesh on 04/03/26.
 //
 
 import SwiftUI
 
 @main
-struct ZomatoApp: App {
-    let persistenceController = PersistenceController.shared
-
+struct FoodieApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }
 }
